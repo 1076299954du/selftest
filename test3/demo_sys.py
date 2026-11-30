@@ -2,7 +2,7 @@
 Author: duzerui
 Date: 2026-11-27 15:35:15
 LastEditors: duzerui
-LastEditTime: 2026-11-27 15:35:24
+LastEditTime: 2026-11-30 10:53:24
 Description:  demo_sys.py
 '''
 # demo_sys.py
@@ -10,6 +10,8 @@ import sys
 
 def main():
     # 1. 打印脚本传入的全部命令行参数
+    # 2.sys.argv [0]：永远是脚本本身的名字（路径 + 文件名）
+    # 3.sys.argv [1]：第 1 个传入参数 后面以此类推
     print("=== sys.argv 命令行参数 ===")
     print(f"参数列表：{sys.argv}")
     print(f"脚本名 argv[0]：{sys.argv[0]}")
