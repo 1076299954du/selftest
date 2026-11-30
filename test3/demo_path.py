@@ -2,8 +2,8 @@
 Author: duzerui
 Date: 2026-11-30 14:41:59
 LastEditors: duzerui
-LastEditTime: 2026-11-30 17:26:25
-Description: 文件功能描述
+LastEditTime: 2026-11-30 17:52:16
+Description: path 模块
 '''
 from pathlib import Path
 # 路径拼接
